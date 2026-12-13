@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Contact Info</title>
+    <link rel="stylesheet" type="text/css" href="contact.css">
+</head>
+
+<body>
+	<form action="confirm.html" method="post">
+		<h1>My Contact Info</h1>
+		<div>
+			<label for="name">Name:</label>
+			<input type="text" name="name" id="name"
+			required autofocus
+			placeholder="Enter your name"
+			title="Enter your full name">
+		</div>
+		<div>
+			<label for="email">E-Mail:</label>
+			<input type="email" name="email" id="email"
+			required
+			placeholder="Enter your email"
+			title="Enter a valid email address">
+		</div>
+		<div>
+			<label for="phone">Mobile phone:</label>
+			<input type="tel" name="phone" id="phone"
+			required
+			pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+			placeholder="nnn-nnn-nnnn"
+			title="Enter phone as 555-123-4567">
+		</div>
+		<div>
+			<label for="zip">ZIP Code:</label>
+			<input type="text" name="zip" id="zip"
+			required
+			pattern="[0-9]{5}"
+			placeholder="nnnnn"
+			title="Enter a five-digit ZIP code">
+		</div>
+		<div>
+			<label for="dob">Date of Birth:</label>
+			<input type="date" name="dob" id="dob">
+		</div>
+		<div>
+			<label></label>
+			<button id="save">Save</button>
+			<button id="reset">Reset</button>
+		</div>
+	</form>
+</body>
+</html>
